@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.0.4",
-  "release_date": "01/12/2026",
-  "release_notes": "### 🚀 Bản cập nhật 1.0.4\n- Nghĩa vụ thuế: cổng thuế đã chuyển phần tra cứu này từ iCanhan sang Dịch vụ công, app đã chuyển theo. Tab Nghĩa vụ thuế tự dùng cổng Dịch vụ công; nếu chưa lưu mật khẩu Dịch vụ công, app dùng mật khẩu iCanhan. Bảng tổng hợp số còn phải nộp nay do app tự cộng từ bảng chi tiết.\n- Lịch tự động: gặp lỗi mạng, cổng thuế bận hoặc lỗi mã xác nhận thì tự thử lại (tối đa 3 lần), chỉ làm lại phần bị lỗi. Sai mật khẩu thì không thử lại. “Chạy ngay”, quét hàng loạt và tra cứu tay giữ như cũ.\n- Cập nhật mục Hướng dẫn.",
-  "download_url": "https://github.com/tienkt5k7-lang/Du-lieu-thue-TNCN---Iglocal/releases/download/v1.0.4/DuLieuThueTNCN_Setup_v1.0.4_x64.exe",
-  "sha256": "6d30ed7ecdbd6328eb41c9aaa199026aeb313c7f5429806d6e9db6b74be8d922",
+  "latest_version": "1.0.5",
+  "release_date": "10/12/2026",
+  "release_notes": "### 🚀 Bản cập nhật 1.0.5\n- Quét hàng loạt (màn Tình trạng nợ): bấm «🔍 Quét nghĩa vụ thuế» hoặc «🛂 Quét xuất cảnh» sẽ mở hộp «Chọn chuyên gia cần quét» — chỉ tích người cần quét, không phải quét lại cả danh bạ; có nút chọn nhanh người bị lỗi ở lượt trước.\n- Quét xong hiện bảng kết quả từng người: ai lỗi, lỗi gì, cần làm gì; có nút sửa mật khẩu và quét lại người bị lỗi. Nút «🕘 Lịch sử quét» xem lại 50 lượt quét gần nhất.\n- Nghĩa vụ thuế: người cổng báo “chưa phát sinh nghĩa vụ thuế” nay hiện đúng là không có khoản nào, không còn báo lỗi. Ảnh mã xác nhận của cổng Dịch vụ công bị hỏng thì app tự lấy ảnh khác.\n- Mỗi thông báo KHẨN chỉ rung chuông và hiện thông báo Windows một lần trên máy này, không báo lại khi app tải lại đúng thông báo đó.\n- Cập nhật mục Hướng dẫn.",
+  "download_url": "https://github.com/tienkt5k7-lang/Du-lieu-thue-TNCN---Iglocal/releases/download/v1.0.5/DuLieuThueTNCN_Setup_v1.0.5_x64.exe",
+  "sha256": "b79e0b0c9ed1415d292433ccfdcdcd6b361fff729bdea26ff929fd33fcd0518b",
   "min_app_version": "1.0.0"
 }
