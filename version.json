@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.0.5",
-  "release_date": "10/12/2026",
-  "release_notes": "### 🚀 Bản cập nhật 1.0.5\n- Quét hàng loạt (màn Tình trạng nợ): bấm «🔍 Quét nghĩa vụ thuế» hoặc «🛂 Quét xuất cảnh» sẽ mở hộp «Chọn chuyên gia cần quét» — chỉ tích người cần quét, không phải quét lại cả danh bạ; có nút chọn nhanh người bị lỗi ở lượt trước.\n- Quét xong hiện bảng kết quả từng người: ai lỗi, lỗi gì, cần làm gì; có nút sửa mật khẩu và quét lại người bị lỗi. Nút «🕘 Lịch sử quét» xem lại 50 lượt quét gần nhất.\n- Nghĩa vụ thuế: người cổng báo “chưa phát sinh nghĩa vụ thuế” nay hiện đúng là không có khoản nào, không còn báo lỗi. Ảnh mã xác nhận của cổng Dịch vụ công bị hỏng thì app tự lấy ảnh khác.\n- Mỗi thông báo KHẨN chỉ rung chuông và hiện thông báo Windows một lần trên máy này, không báo lại khi app tải lại đúng thông báo đó.\n- Cập nhật mục Hướng dẫn.",
-  "download_url": "https://github.com/tienkt5k7-lang/Du-lieu-thue-TNCN---Iglocal/releases/download/v1.0.5/DuLieuThueTNCN_Setup_v1.0.5_x64.exe",
-  "sha256": "b79e0b0c9ed1415d292433ccfdcdcd6b361fff729bdea26ff929fd33fcd0518b",
+  "latest_version": "1.0.6",
+  "release_date": "27/12/2026",
+  "release_notes": "### 🚀 Bản cập nhật 1.0.6\n- 🕘 Lịch sử nợ: bấm nút ▾ cạnh số nợ (màn Tình trạng nợ) hoặc «Chi tiết» (màn Tổng hợp công ty) có thêm thẻ «Lịch sử nợ»: từng lần tra còn nợ những kỳ thuế nào, hạn nộp ngày nào, bao nhiêu tiền; kỳ nào đã hết và hết trong khoảng giữa hai lần tra nào.\n- 📤 Copy hồ sơ lên kho chung cho nhiều chuyên gia một lần: tích nhóm ở màn Nhóm khách hàng rồi bấm «Copy lên kho chung». Hộp quét hàng loạt có thêm ô tự copy và tự gửi báo cáo sau khi quét xong.\n- 📊 Xuất Excel ở màn Tình trạng nợ: lấy đúng những người đang hiện trong bảng, mỗi người một dòng, có tổng nợ, nợ của kỳ nào và hạn nộp.\n- Kho tờ khai: cột «Tổng cộng» chỉ cộng tờ khai mới nhất của mỗi kỳ. Tờ bổ sung không còn bị cộng chồng lên tờ gốc, tờ bị cơ quan thuế từ chối không cộng.\n- Cập nhật mục Hướng dẫn, thêm hình minh hoạ từng bước cho các điểm mới.",
+  "download_url": "https://github.com/tienkt5k7-lang/Du-lieu-thue-TNCN---Iglocal/releases/download/v1.0.6/DuLieuThueTNCN_Setup_v1.0.6_x64.exe",
+  "sha256": "07b00d203fd73a60bf052f5488650c9dd1ccba71c7d6667e87c9e7938debb418",
   "min_app_version": "1.0.0"
 }
